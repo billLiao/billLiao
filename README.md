@@ -14,7 +14,7 @@ Bringing products from 0 to 1 with AI technology. Currently exploring:
 
 ### 🚀 Live Projects
 
-#### [🔍ScanPDF.online](https://www.scanpdf.online)  
+#### [🔍ScanPDF.online](https://scanpdf.site/)  
 Make your PDFs look scannedm  
 _"scanpdf.online is a free tools that can make PDFs look scanned. You can obtain the scanned version of the file with just a click of the mouse."_
 
