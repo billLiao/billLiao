@@ -23,6 +23,9 @@ AI-Generated + Human-Curated Chinese Recipe Library
 `DeepSeek Recipe Generation` `Culinary NLP` `Community Collaboration`  
 _"Preserving grandma's secret recipes in the digital age"_
 
+### [Vibe Games](https://vibegames.top)
+Play the Best AI-Made Games
+Right in Your Browser
 ---
 
 ### 🤖 AI Learning Notes
